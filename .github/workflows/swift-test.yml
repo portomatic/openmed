@@ -89,7 +89,7 @@ concurrency:
 jobs:
   build-and-test:
     name: Build & Test OpenMedKit
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -148,7 +148,7 @@ jobs:
 
   strict-concurrency:
     name: Strict concurrency (macOS and iOS)
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -171,7 +171,7 @@ jobs:
 
   api-baseline-ios:
     name: Check iOS Swift API baseline
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -219,7 +219,7 @@ jobs:
 
   build-ios:
     name: Build for iOS
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -240,7 +240,7 @@ jobs:
 
   build-watchos:
     name: Build & Test watchOS Simulator
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -277,7 +277,7 @@ jobs:
 
   build-visionos:
     name: Build & Test visionOS Simulator
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -336,7 +336,7 @@ jobs:
 
   test-ios-simulator:
     name: Test iOS Simulator
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
